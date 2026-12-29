@@ -6,8 +6,6 @@ I design and build complete systems that a company's daily operations run on: fr
 
 - 💼 **Software Engineer** at Laboprint, building backend services, ERP integrations and LLM-based systems
 - 🎓 **Master's student** in Computer Science (AI specialization) at Adam Mickiewicz University in Poznań
-- 🔬 **Thesis:** multimodal real estate valuation combining computer vision and NLP
-- 🌍 Polish (native) · English (C1) · German (B1)
 
 <p>
   <a href="https://db-resume.vercel.app/en"><img src="https://img.shields.io/badge/Portfolio-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
